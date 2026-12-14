@@ -7,6 +7,7 @@ My LeetCode problem-solving journey using Python.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sachin9525/LeetCode-Solutions/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 ## String
