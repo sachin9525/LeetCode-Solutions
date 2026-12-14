@@ -6,6 +6,7 @@ My LeetCode problem-solving journey using Python.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0412-fizz-buzz](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -23,4 +24,12 @@ My LeetCode problem-solving journey using Python.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
