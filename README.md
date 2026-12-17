@@ -24,6 +24,7 @@ My LeetCode problem-solving journey using Python.
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sachin9525/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sachin9525/LeetCode-Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/sachin9525/LeetCode-Solutions/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
